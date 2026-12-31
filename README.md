@@ -12,7 +12,7 @@ A prayer for immediate and lasting relief for those in pain and suffering, the r
 
 ## More prayers to come
 
-God willing (Insha Allah), more prayers will be added to this collection over time. You are welcome to return whenever you wish.
+God willing, more prayers will be added to this collection over time. You are welcome to return whenever you wish.
 
 ## Read, print and share
 
