@@ -11,6 +11,13 @@ A prayer for immediate and lasting relief for those in pain and suffering, the r
 **[Read the prayer directly (Markdown)](./A_New_Year_Prayer_for_Humanity_2027.md)**  
 [Read or download the original PDF](./A_New_Year_Prayer_for_Humanity_2027.pdf)
 
+### A Prayer for Humanity — Now and Forever
+
+A prayer for healing, protection and enduring peace.
+
+**[Read the prayer directly (Markdown)](./A_Prayer_for_Humanity_Now_and_Forever.md)**  
+[Read or download the original PDF](./A_Prayer_for_Humanity_Now_and_Forever.pdf)
+
 ## More prayers to come
 
 God willing, more prayers will be added to this collection over time. You are welcome to return whenever you wish.
