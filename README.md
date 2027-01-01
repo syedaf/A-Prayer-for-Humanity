@@ -8,7 +8,8 @@ A collection of heartfelt prayers for peace, human dignity, justice, compassion,
 
 A prayer for immediate and lasting relief for those in pain and suffering, the restoration of human dignity, responsible stewardship of public resources, a more peaceful world and a shared future.
 
-**[Read or download the prayer (PDF)](./A_New_Year_Prayer_for_Humanity_2027.pdf)**
+**[Read the prayer directly (Markdown)](./A_New_Year_Prayer_for_Humanity_2027.md)**  
+[Read or download the original PDF](./A_New_Year_Prayer_for_Humanity_2027.pdf)
 
 ## More prayers to come
 
@@ -28,4 +29,4 @@ No registration, payment or donation is required.
 
 ## Never Be Forgotten
 
-[Read the prayer of remembrance and daily duas](./never-be-forgotten/README.md). These prayers are freely available to read directly on GitHub. No purchase or donation is required.
+[Read the prayer of remembrance and daily duas](https://github.com/syedaf/never-be-forgotten). These prayers are freely available to read directly on GitHub. No purchase or donation is required.
