@@ -14,7 +14,7 @@ Remember the countless victims and the unimaginable chaos that wrongdoing leaves
 
 Comfort the grieving. Strengthen the weary. Grant us patience without surrendering our hope, and courage without surrendering our compassion.
 
-O Allah, Thy judgment on the Day of Judgment is in Thy hands. We earnestly pray for justice here in this life, in the courts, for the victims and for all who still bear the consequences. Help us remember and act with integrity while we wait.
+O Lord, Thy judgment on the Day of Judgment is in Thy hands. We earnestly pray for justice here in this life, in the courts, for the victims and for all who still bear the consequences. Help us remember and act with integrity while we wait.
 
 May they never be forgotten. Amen.
 
