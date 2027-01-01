@@ -18,10 +18,12 @@ O Lord, Thy judgment on the Day of Judgment is in Thy hands. We earnestly pray f
 
 May they never be forgotten. Amen.
 
+[Download the prayer of remembrance (PDF)](Prayer_of_Remembrance.pdf)
+
 ## Daily duas
 
 Read the prayers directly here on GitHub.
 
-- [2027-01-01](daily-duas/2027-01-01.md)
+- [2027-01-01](daily-duas/2027-01-01.md) · [PDF](daily-duas/2027-01-01.pdf)
 
 Add each new prayer in `daily-duas/YYYY-MM-DD.md` and link it in this list.
