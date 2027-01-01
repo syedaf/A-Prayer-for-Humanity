@@ -25,3 +25,7 @@ No registration, payment or donation is required.
 > Our Father in Heaven, let no blessing bestowed upon one person require another person's suffering. Let every advancement of humanity become an advancement in our humanity. And let the good that begins today never end.
 >
 > Amen.
+
+## Never Be Forgotten
+
+[Read the prayer of remembrance and daily duas](./never-be-forgotten/README.md). These prayers are freely available to read directly on GitHub. No purchase or donation is required.
